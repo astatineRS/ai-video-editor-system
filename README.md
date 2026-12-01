@@ -10,7 +10,7 @@ Start here: **[GUIDE.md](GUIDE.md)** (10 minutes to read, about an hour to set u
 | --- | --- |
 | `GUIDE.md` | The full step-by-step setup, in the same order as the reel |
 | `CLAUDE.md` | The rules file. This is the most important file. It is also inside `folder-template/` |
-| `folder-template/` | Copy this to your Desktop. It has the folder structure, `CLAUDE.md`, blank `STYLE.md`, `BRIEF.md`, platform specs, `new_project.sh` and two skills in `.claude/skills/`: `video-producer` (runs a job end to end) and `video-style-learner` (learns style from your reference reels) |
+| `folder-template/` | Copy this to your Desktop. It has the folder structure, `CLAUDE.md`, blank `STYLE.md`, `BRIEF.md`, platform specs, `new_project.sh` and three skills in `.claude/skills/`: `video-producer` (runs a job end to end), `video-style-learner` (learns style from your reference reels) and `video-retention-architect` (writes hooks and A/V scripts, audits drafts for retention drop-offs) |
 | `prompts/` | Copy-paste prompts for each step |
 
 ## Quick start
